@@ -1,4 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0e75b6,100:1b1f3b&height=240&section=header&text=Eyouel%20(Prime)%20Kibret&fontSize=50&fontColor=ffffff&fontAlignY=38&animation=twinkling&desc=AWS%20Solutions%20Architect%20%7C%20Distributed%20Systems%20%7C%20Networks%20%7C%20Operating%20Systems&descAlignY=60&descSize=17" width="100%" alt="Eyouel Kibret" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0e75b6,100:1b1f3b&height=240&section=header&text=Eyouel%20Kibret&fontSize=50&fontColor=ffffff&fontAlignY=38&animation=twinkling&desc=AWS%20Solutions%20Architect%20%7C%20Distributed%20Systems%20%7C%20Networks%20%7C%20Operating%20Systems&descAlignY=60&descSize=17" width="100%" alt="Eyouel Kibret" />
 
 <div align="center">
 
